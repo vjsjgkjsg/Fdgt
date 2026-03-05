@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎮 Игры — Образовательный проект Козыбаева</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="games-styles.css">
+</head>
+<body class="games-page">
+
+<header class="header">
+  <div class="container">
+    <div class="header-top">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">🎓</div>
+        <div class="logo-text">
+          <h1>Университет Козыбаева</h1>
+          <p>Образовательный проект · г. Петропавловск</p>
+        </div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="ru">RU</button>
+        <button class="lang-btn" data-lang="kz">KZ</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+    </div>
+  </div>
+  <nav class="nav">
+    <div class="container">
+      <ul class="nav-list">
+        <li><a href="index.html" class="nav-link"><span class="nav-icon">🏠</span><span>Главная</span></a></li>
+        <li><a href="sights.html" class="nav-link"><span class="nav-icon">🏙️</span><span>Достопримечательности</span></a></li>
+        <li><a href="methodical.html" class="nav-link"><span class="nav-icon">📚</span><span>Методическая копилка</span></a></li>
+        <li><a href="talks.html" class="nav-link"><span class="nav-icon">💬</span><span>Полезные беседы</span></a></li>
+        <li><a href="games.html" class="nav-link active"><span class="nav-icon">🎮</span><span>Игры</span></a></li>
+        <li><a href="presentations.html" class="nav-link"><span class="nav-icon">📊</span><span>Презентации</span></a></li>
+        <li><a href="contacts.html" class="nav-link"><span class="nav-icon">📍</span><span>Контакты</span></a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<section class="games-hero">
+  <h1>🎮 Интерактивные игры</h1>
+  <p>Играй онлайн или в группе с воспитателем — учись и веселись!</p>
+</section>
+
+<section class="section">
+  <div class="container">
+    
+    <div style="text-align:center;margin-bottom:48px">
+      <div class="tabs-container">
+        <button class="tab-btn active" onclick="switchTab('online-games')">
+          💻 Онлайн игры
+        </button>
+        <button class="tab-btn" onclick="switchTab('school-games')">
+          🏫 Игры в группе
+        </button>
+      </div>
+    </div>
+
+    <!-- === ВКЛАДКА: ОНЛАЙН ИГРЫ === -->
+    <div id="online-games" class="tab-content active">
+      <h2 style="font-size:2rem;font-weight:900;color:#2d3748;margin-bottom:16px;text-align:center">Играй прямо сейчас!</h2>
+      <p style="text-align:center;color:#718096;font-size:1.05rem;margin-bottom:48px;max-width:700px;margin-left:auto;margin-right:auto">Нажми на карточку игры и начни играть. Все игры работают в браузере — ничего скачивать не нужно!</p>
+      
+      <div class="games-grid">
+        
+        <div class="game-card" onclick="openGame('quiz-modal')">
+          <div class="game-card-image" style="background:linear-gradient(135deg,#667eea,#764ba2)">
+            🧠
+          </div>
+          <div class="game-card-body">
+            <h3 class="game-card-title">Викторина «Знаток Петропавловска»</h3>
+            <p class="game-card-desc">Проверь свои знания о родном городе! 8 вопросов от простых к сложным.</p>
+            <div class="game-card-meta">
+              <span class="game-badge">🎯 Викторина</span>
+              <span class="game-badge">⏱️ 3-5 мин</span>
+            </div>
+            <div class="game-card-footer">
+              <button class="play-btn">▶️ Играть</button>
+              <span class="difficulty">Легко</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="game-card" onclick="openGame('memory-modal')">
+          <div class="game-card-image" style="background:linear-gradient(135deg,#f093fb,#f5576c)">
+            🃏
+          </div>
+          <div class="game-card-body">
+            <h3 class="game-card-title">Память — Символы Казахстана</h3>
+            <p class="game-card-desc">Найди все пары карточек! Тренируй память и внимание.</p>
+            <div class="game-card-meta">
+              <span class="game-badge">🧠 Память</span>
+              <span class="game-badge">⏱️ 2-4 мин</span>
+            </div>
+            <div class="game-card-footer">
+              <button class="play-btn">▶️ Играть</button>
+              <span class="difficulty">Средне</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="game-card" onclick="openGame('word-modal')">
+          <div class="game-card-image" style="background:linear-gradient(135deg,#4facfe,#00f2fe)">
+            📝
+          </div>
+          <div class="game-card-body">
+            <h3 class="game-card-title">Угадай слово</h3>
+            <p class="game-card-desc">Угадай достопримечательность по подсказке. У тебя 6 попыток!</p>
+            <div class="game-card-meta">
+              <span class="game-badge">📖 Слова</span>
+              <span class="game-badge">⏱️ 2-3 мин</span>
+            </div>
+            <div class="game-card-footer">
+              <button class="play-btn">▶️ Играть</button>
+              <span class="difficulty">Средне</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="game-card" onclick="openGame('puzzle-modal')">
+          <div class="game-card-image" style="background:linear-gradient(135deg,#43e97b,#38f9d7)">
+            🧩
+          </div>
+          <div class="game-card-body">
+            <h3 class="game-card-title">Пятнашки</h3>
+            <p class="game-card-desc">Классическая головоломка! Расставь числа от 1 до 8 по порядку.</p>
+            <div class="game-card-meta">
+              <span class="game-badge">🎲 Логика</span>
+              <span class="game-badge">⏱️ 3-10 мин</span>
+            </div>
+            <div class="game-card-footer">
+              <button class="play-btn">▶️ Играть</button>
+              <span class="difficulty">Сложно</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="game-card" onclick="openGame('pairs-modal')">
+          <div class="game-card-image" style="background:linear-gradient(135deg,#fa709a,#fee140)">
+            🎨
+          </div>
+          <div class="game-card-body">
+            <h3 class="game-card-title">Найди пару — Культура</h3>
+            <p class="game-card-desc">Найди одинаковые предметы казахской культуры. 12 карточек!</p>
+            <div class="game-card-meta">
+              <span class="game-badge">🎭 Культура</span>
+              <span class="game-badge">⏱️ 2-4 мин</span>
+            </div>
+            <div class="game-card-footer">
+              <button class="play-btn">▶️ Играть</button>
+              <span class="difficulty">Легко</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="game-card" onclick="openGame('colors-modal')">
+          <div class="game-card-image" style="background:linear-gradient(135deg,#ffecd2,#fcb69f)">
+            🌈
+          </div>
+          <div class="game-card-body">
+            <h3 class="game-card-title">Цвета и слова</h3>
+            <p class="game-card-desc">Проверь внимание! Совпадает ли цвет текста с названием?</p>
+            <div class="game-card-meta">
+              <span class="game-badge">👁️ Внимание</span>
+              <span class="game-badge">⏱️ 1-2 мин</span>
+            </div>
+            <div class="game-card-footer">
+              <button class="play-btn">▶️ Играть</button>
+              <span class="difficulty">Легко</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- === ВКЛАДКА: ИГРЫ В ГРУППЕ === -->
+    <div id="school-games" class="tab-content">
+      <h2 style="font-size:2rem;font-weight:900;color:#2d3748;margin-bottom:16px;text-align:center">Игры для занятий с детьми</h2>
+      <p style="text-align:center;color:#718096;font-size:1.05rem;margin-bottom:48px;max-width:700px;margin-left:auto;margin-right:auto">Готовые сценарии подвижных, настольных и словесных игр. Для воспитателей и родителей.</p>
+      
+      <!-- ИГРА 1 -->
+      <div class="school-game-card">
+        <div class="school-game-header">
+          <div class="school-game-icon">🏃</div>
+          <div class="school-game-info">
+            <h3>«Я иду к реке Ишим»</h3>
+            <div class="school-game-tags">
+              <span class="school-tag">🏃 Подвижная</span>
+              <span class="school-tag">👧 4-7 лет</span>
+              <span class="school-tag">👥 5-25 детей</span>
+              <span class="school-tag">⏱️ 10-15 мин</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="school-game-section">
+          <h4>📋 Цель игры</h4>
+          <p>Развитие координации движений, внимания, знакомство с рекой Ишим. Дети выполняют движения по команде воспитателя.</p>
+        </div>
+        
+        <div class="school-game-section">
+          <h4>🎯 Правила</h4>
+          <ol>
+            <li>Дети стоят в линию на одной стороне площадки</li>
+            <li>Воспитатель называет действие (например, «идём по мостику»)</li>
+            <li>Дети выполняют соответствующее движение</li>
+            <li>Кто ошибается — делает шаг назад</li>
+            <li>Первый дошедший до «реки» — победитель</li>
+          </ol>
+        </div>
+        
+        <div class="school-game-section">
+          <h4>🎪 Варианты движений</h4>
+          <ul>
+            <li>«Идём по мостику» — руки в стороны, идём медленно</li>
+            <li>«Плывём как рыбки» — движения руками как при плавании</li>
+            <li>«Летим как утки» — машем руками-крыльями</li>
+            <li>«Прыгаем через камни» — прыжки на двух ногах</li>
+            <li>«Идём по берегу» — обычная ходьба</li>
+          </ul>
+        </div>
+        
+        <div class="highlight-box">
+          <p><strong>💡 Совет воспитателю:</strong> Можно усложнить игру, увеличив темп или добавив свои движения. Хорошо проводить на прогулке!</p>
+        </div>
+      </div>
+
+      <!-- ИГРА 2 -->
+      <div class="school-game-card">
+        <div class="school-game-header">
+          <div class="school-game-icon">🗺️</div>
+          <div class="school-game-info">
+            <h3>«Найди на карте»</h3>
+            <div class="school-game-tags">
+              <span class="school-tag">🧩 Настольная</span>
+              <span class="school-tag">👧 5-7 лет</span>
+              <span class="school-tag">👥 2-6 детей</span>
+              <span class="school-tag">⏱️ 15-20 мин</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="school-game-section">
+          <h4>📋 Цель игры</h4>
+          <p>Знакомство с картой Петропавловска, развитие ориентирования, запоминание достопримечательностей.</p>
+        </div>
+        
+        <div class="school-game-section">
+          <h4>🛠️ Что понадобится</h4>
+          <ul>
+            <li>Большая карта Петропавловска (можно нарисовать самим)</li>
+            <li>Фишки разных цветов для каждого игрока</li>
+            <li>Карточки с картинками достопримечательностей</li>
+          </ul>
+        </div>
+        
+        <div class="school-game-section">
+          <h4>🎯 Правила</h4>
+          <ol>
+            <li>Разложите карту на столе</li>
+            <li>Воспитатель показывает карточку (например, «Музей»)</li>
+            <li>Дети ищут это место на карте</li>
+            <li>Кто первый нашёл — ставит свою фишку и получает 1 балл</li>
+            <li>Игра до 5-10 баллов</li>
+          </ol>
+        </div>
+        
+        <div class="highlight-box">
+          <p><strong>💡 Совет воспитателю:</strong> Перед игрой покажите детям настоящую карту города или проведите виртуальную экскурсию.</p>
+        </div>
+      </div>
+
+      <!-- ИГРА 3 -->
+      <div class="school-game-card">
+        <div class="school-game-header">
+          <div class="school-game-icon">🗣️</div>
+          <div class="school-game-info">
+            <h3>«Расскажи о городе»</h3>
+            <div class="school-game-tags">
+              <span class="school-tag">💬 Словесная</span>
+              <span class="school-tag">👧 5-7 лет</span>
+              <span class="school-tag">👥 1-20 детей</span>
+              <span class="school-tag">⏱️ 15-25 мин</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="school-game-section">
+          <h4>📋 Цель игры</h4>
+          <p>Развитие связной речи, умения составлять рассказ, закрепление знаний о Петропавловске.</p>
+        </div>
+        
+        <div class="school-game-section">
+          <h4>🛠️ Что понадобится</h4>
+          <ul>
+            <li>Карточки с изображениями мест города (10-15 штук)</li>
+            <li>Мешочек или коробка для карточек</li>
+          </ul>
+        </div>
+        
+        <div class="school-game-section">
+          <h4>🎯 Правила</h4>
+          <ol>
+            <li>Ребёнок вытягивает карточку из мешочка</li>
+            <li>Рассказывает о месте: что это, где находится, что там делают</li>
+            <li>Воспитатель помогает вопросами: «А ты был там? Что тебе понравилось?»</li>
+            <li>Остальные дети могут дополнять рассказ</li>
+            <li>Каждый участник получает 2-3 карточки</li>
+          </ol>
+        </div>
+        
+        <div class="school-game-section">
+          <h4>❓ Помогающие вопросы</h4>
+          <ul>
+            <li>Как называется это место?</li>
+            <li>Где оно находится в нашем городе?</li>
+            <li>Что там можно увидеть?</li>
+            <li>Кто там работает?</li>
+            <li>Ты был там? Расскажи!</li>
+          </ul>
+        </div>
+        
+        <div class="highlight-box">
+          <p><strong>💡 Совет воспитателю:</strong> Хвалите детей за любой ответ, помогайте наводящими вопросами. Можно записывать лучшие рассказы!</p>
+        </div>
+      </div>
+
+      <!-- ИГРА 4 -->
+      <div class="school-game-card">
+        <div class="school-game-header">
+          <div class="school-game-icon">🎨</div>
+          <div class="school-game-info">
+            <h3>«Нарисуй свой район»</h3>
+            <div class="school-game-tags">
+              <span class="school-tag">🖍️ Творческая</span>
+              <span class="school-tag">👧 4-7 лет</span>
+              <span class="school-tag">👥 1-30 детей</span>
+              <span class="school-tag">⏱️ 25-30 мин</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="school-game-section">
+          <h4>📋 Цель игры</h4>
+          <p>Развитие творческих способностей, закрепление знаний о своём районе, формирование любви к малой родине.</p>
+        </div>
+        
+        <div class="school-game-section">
+          <h4>🛠️ Что понадобится</h4>
+          <ul>
+            <li>Листы бумаги А4 или А3</li>
+            <li>Цветные карандаши, фломастеры, краски</li>
+            <li>Можно: наклейки, вырезки из журналов</li>
+          </ul>
+        </div>
+        
+        <div class="school-game-section">
+          <h4>🎯 Ход занятия</h4>
+          <ol>
+            <li>Беседа: «Где вы живёте? Что есть рядом с вашим домом?»</li>
+            <li>Каждый ребёнок рисует свой двор/улицу/любимое место</li>
+            <li>После завершения — мини-выставка работ</li>
+            <li>Каждый рассказывает о своём рисунке (1-2 минуты)</li>
+            <li>Создаётся общая «Книга нашего города» из всех рисунков</li>
+          </ol>
+        </div>
+        
+        <div class="highlight-box">
+          <p><strong>💡 Совет воспитателю:</strong> Можно сделать выставку в группе или подарить рисунки родителям. Отличная идея для родительского собрания!</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <!-- БЛОК ДОВЕРИЯ -->
+    <div class="trust-badge">
+      <div class="trust-badge-icon">🎓</div>
+      <div class="trust-badge-content">
+        <div class="trust-badge-title">Проект разработан на базе кафедры педагогики</div>
+        <div class="trust-badge-subtitle">Университета имени М. Козыбаева</div>
+      </div>
+    </div>
+    
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <div class="footer-logo-icon">🎓</div>
+          <div>
+            <div class="footer-logo-title">Университет Козыбаева</div>
+            <div class="footer-logo-sub">Образовательный проект</div>
+          </div>
+        </div>
+        <p class="footer-text">Дипломный образовательный проект для дошкольников Петропавловска, 2025.</p>
+      </div>
+      
+      <div>
+        <h4>Разделы</h4>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="methodical.html">Методическая копилка</a></li>
+          <li><a href="games.html">Игры</a></li>
+          <li><a href="presentations.html">Презентации</a></li>
+        </ul>
+      </div>
+      
+      <div>
+        <h4>Для кого</h4>
+        <ul>
+          <li><a href="methodical.html">Воспитателям</a></li>
+          <li><a href="methodical.html">Родителям</a></li>
+          <li><a href="games.html">Детям</a></li>
+        </ul>
+      </div>
+      
+      <div>
+        <h4>Контакты</h4>
+        <ul class="footer-contacts">
+          <li><span>📍</span> г. Петропавловск</li>
+          <li><span>📧</span> info@nkzu.kz</li>
+          <li><span>📞</span> +7 (7152) 46-14-14</li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>© 2025 Университет имени М. Козыбаева. Все права защищены.</p>
+      <p>Дипломный проект · г. Петропавловск</p>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop">↑</button>
+
+<!-- === МОДАЛЬНЫЕ ОКНА ИГР === -->
+
+<!-- Модалка 1: Викторина -->
+<div id="quiz-modal" class="game-modal">
+  <div class="game-modal-content">
+    <div class="game-modal-header">
+      <div class="game-modal-title">🧠 Викторина</div>
+      <button class="close-btn" onclick="closeGame()">✕</button>
+    </div>
+    <div class="game-modal-body">
+      <div class="game-container">
+        <div class="game-description">
+          📚 8 вопросов о Петропавловске. Выбери правильный ответ!
+        </div>
+        <div class="progress-bar"><div class="progress-fill" id="quiz-progress" style="width:0"></div></div>
+        <div class="stat-box" style="margin-bottom:20px"><div class="stat-num" id="quiz-score" style="font-size:1.2rem;margin:0">Вопрос 1 из 8 • Очки: 0</div></div>
+        <div id="quiz-question" style="font-size:1.3rem;font-weight:800;color:#2d3748;margin-bottom:24px;padding:20px;background:white;border-radius:16px;min-height:80px;display:flex;align-items:center;justify-content:center">Нажми «Начать»!</div>
+        <div id="quiz-options" style="display:none;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:20px"></div>
+        <div id="quiz-result" style="display:none;padding:16px;border-radius:12px;margin-bottom:20px;text-align:center;font-weight:700"></div>
+        <div style="text-align:center;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+          <button id="quiz-start" class="game-btn game-btn-primary" onclick="startQuiz()">🎮 Начать</button>
+          <button id="quiz-next" class="game-btn game-btn-secondary" onclick="nextQuiz()" style="display:none">Далее →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Модалка 2: Память -->
+<div id="memory-modal" class="game-modal">
+  <div class="game-modal-content">
+    <div class="game-modal-header">
+      <div class="game-modal-title">🃏 Память</div>
+      <button class="close-btn" onclick="closeGame()">✕</button>
+    </div>
+    <div class="game-modal-body">
+      <div class="game-container">
+        <div class="game-description">
+          🎯 Найди все 6 пар карточек! Переворачивай по 2 карточки за раз.
+        </div>
+        <div class="game-stats">
+          <div class="stat-box"><div class="stat-num" id="memory-moves">0</div><div class="stat-label">Ходов</div></div>
+          <div class="stat-box"><div class="stat-num" id="memory-pairs">0/6</div><div class="stat-label">Пары</div></div>
+          <div class="stat-box"><div class="stat-num" id="memory-time">0:00</div><div class="stat-label">Время</div></div>
+        </div>
+        <div id="memory-grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:500px;margin:0 auto 24px"></div>
+        <div style="text-align:center">
+          <button class="game-btn game-btn-primary" onclick="initMemory()">🔄 Перезапуск</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Модалка 3: Угадай слово -->
+<div id="word-modal" class="game-modal">
+  <div class="game-modal-content">
+    <div class="game-modal-header">
+      <div class="game-modal-title">📝 Угадай слово</div>
+      <button class="close-btn" onclick="closeGame()">✕</button>
+    </div>
+    <div class="game-modal-body">
+      <div class="game-container">
+        <div id="word-hint" style="background:linear-gradient(135deg,#fef3c7,#fde68a);padding:16px;border-radius:12px;margin-bottom:20px;font-weight:700;color:#78350f">💡 Подсказка появится здесь</div>
+        <div id="word-lives" style="text-align:center;font-size:2rem;margin-bottom:20px">❤️❤️❤️❤️❤️❤️</div>
+        <div id="word-display" style="font-size:2.5rem;font-weight:900;letter-spacing:1rem;color:#667eea;text-align:center;margin:24px 0;font-family:monospace">_ _ _ _ _</div>
+        <div id="word-keyboard" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(45px,1fr));gap:8px;max-width:600px;margin:0 auto 24px"></div>
+        <div style="text-align:center">
+          <button class="game-btn game-btn-primary" onclick="initWord()">🔄 Новое слово</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Модалка 4: Пятнашки -->
+<div id="puzzle-modal" class="game-modal">
+  <div class="game-modal-content">
+    <div class="game-modal-header">
+      <div class="game-modal-title">🧩 Пятнашки</div>
+      <button class="close-btn" onclick="closeGame()">✕</button>
+    </div>
+    <div class="game-modal-body">
+      <div class="game-container">
+        <div class="game-description">
+          🎲 Расставь числа от 1 до 8 по порядку. Нажимай на плитки рядом с пустой клеткой!
+        </div>
+        <div class="stat-box" style="margin-bottom:24px"><div class="stat-num" id="puzzle-moves" style="margin:0">0</div><div class="stat-label">Ходов</div></div>
+        <div id="puzzle-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:350px;margin:0 auto 24px"></div>
+        <div style="text-align:center">
+          <button class="game-btn game-btn-primary" onclick="initPuzzle()">🔄 Перемешать</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Модалка 5: Найди пару -->
+<div id="pairs-modal" class="game-modal">
+  <div class="game-modal-content">
+    <div class="game-modal-header">
+      <div class="game-modal-title">🎨 Найди пару</div>
+      <button class="close-btn" onclick="closeGame()">✕</button>
+    </div>
+    <div class="game-modal-body">
+      <div class="game-container">
+        <div class="game-description">
+          🎭 Найди все 6 одинаковых пар! Нажимай на карточки.
+        </div>
+        <div class="game-stats">
+          <div class="stat-box"><div class="stat-num" id="pairs-moves">0</div><div class="stat-label">Ходов</div></div>
+          <div class="stat-box"><div class="stat-num" id="pairs-found">0/6</div><div class="stat-label">Найдено</div></div>
+        </div>
+        <div id="pairs-grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:500px;margin:0 auto 24px"></div>
+        <div style="text-align:center">
+          <button class="game-btn game-btn-primary" onclick="initPairs()">🔄 Перезапуск</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Модалка 6: Цвета -->
+<div id="colors-modal" class="game-modal">
+  <div class="game-modal-content">
+    <div class="game-modal-header">
+      <div class="game-modal-title">🌈 Цвета и слова</div>
+      <button class="close-btn" onclick="closeGame()">✕</button>
+    </div>
+    <div class="game-modal-body">
+      <div class="game-container">
+        <div class="game-description">
+          👁️ Проверь своё внимание! Совпадает ли ЦВЕТ текста с НАЗВАНИЕМ цвета?
+        </div>
+        <div class="stat-box" style="margin-bottom:24px"><div class="stat-num" id="colors-score" style="margin:0">0/0</div><div class="stat-label">Правильных</div></div>
+        <div id="colors-word" style="font-size:4rem;font-weight:900;text-align:center;margin:32px 0;min-height:120px;display:flex;align-items:center;justify-content:center">КРАСНЫЙ</div>
+        <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+          <button id="colors-yes" class="game-btn game-btn-secondary" style="font-size:1.3rem;padding:20px 48px">✓ Да</button>
+          <button id="colors-no" class="game-btn game-btn-primary" style="font-size:1.3rem;padding:20px 48px">✗ Нет</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  /* Стили для карточек игр в модалках */
+  .quiz-option{padding:16px;background:white;border:3px solid #e2e8f0;border-radius:12px;font-weight:700;cursor:pointer;transition:all .3s ease;text-align:left}
+  .quiz-option:hover{border-color:#667eea;background:linear-gradient(135deg,#e3f2fd,#f3e5f5);transform:translateY(-2px)}
+  .quiz-option.correct{border-color:#48bb78;background:linear-gradient(135deg,#c6f6d5,#9ae6b4);color:#22543d}
+  .quiz-option.wrong{border-color:#f56565;background:linear-gradient(135deg,#fed7d7,#fc8181);color:#742a2a}
+  .memory-card,.pair-card{aspect-ratio:1;background:linear-gradient(135deg,#667eea,#764ba2);border-radius:16px;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:2.5rem;transition:all .3s ease;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+  .memory-card:hover,.pair-card:hover{transform:scale(1.05)}
+  .memory-card.flipped,.pair-card.flipped{background:white;border:3px solid #667eea}
+  .memory-card.matched,.pair-card.matched{background:linear-gradient(135deg,#48bb78,#38a169)}
+  .word-key{padding:12px;background:white;border:2px solid #e2e8f0;border-radius:10px;font-weight:800;font-size:1.1rem;cursor:pointer;transition:all .2s ease;text-transform:uppercase}
+  .word-key:hover{background:#667eea;color:white;transform:scale(1.1)}
+  .word-key.used{background:#cbd5e0;color:#a0aec0;cursor:not-allowed}
+  .puzzle-tile{aspect-ratio:1;background:linear-gradient(135deg,#667eea,#764ba2);border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:2.5rem;font-weight:900;color:white;cursor:pointer;transition:all .3s ease;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+  .puzzle-tile:hover{transform:scale(1.05)}
+  .puzzle-tile.empty{background:#e2e8f0;cursor:default}
+</style>
+
+<script src="script.js"></script>
+<script src="games-scripts.js"></script>
+</body>
+</html>

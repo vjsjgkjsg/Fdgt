@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Методическая копилка — Конспекты занятий</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="methodical-styles.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="container">
+    <div class="header-content">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">🎓</div>
+        <div class="logo-text">
+          <div class="logo-title">Университет Козыбаева</div>
+          <div class="logo-subtitle">Мой Петропавловск</div>
+        </div>
+      </a>
+      
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      
+      <nav class="nav" id="mainNav">
+        <a href="index.html" class="nav-link"><span>🏠</span> Главная</a>
+        <a href="sights.html" class="nav-link"><span>🏙️</span> Достопримечательности</a>
+        <a href="methodical.html" class="nav-link active"><span>📚</span> Методическая копилка</a>
+        <a href="talks.html" class="nav-link"><span>💬</span> Беседы</a>
+        <a href="games.html" class="nav-link"><span>🎮</span> Игры</a>
+        <a href="presentations.html" class="nav-link"><span>📊</span> Презентации</a>
+        <a href="contacts.html" class="nav-link"><span>📍</span> Контакты</a>
+      </nav>
+      
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="ru">RU</button>
+        <button class="lang-btn" data-lang="kz">KZ</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="container">
+    <div class="breadcrumbs">
+      <a href="index.html">Главная</a>
+      <span>/</span>
+      <span>Методическая копилка</span>
+    </div>
+    <h1 class="page-title">Методическая копилка</h1>
+    <p class="page-subtitle">Готовые конспекты занятий для воспитателей с подробными планами, целями и материалами</p>
+  </div>
+</div>
+
+<section class="lessons-section">
+  <div class="container">
+    
+    <div class="filters">
+      <button class="filter-btn active" data-age="all">Все возраста</button>
+      <button class="filter-btn" data-age="3-4">3-4 года</button>
+      <button class="filter-btn" data-age="4-5">4-5 лет</button>
+      <button class="filter-btn" data-age="5-6">5-6 лет</button>
+      <button class="filter-btn" data-age="6-7">6-7 лет</button>
+    </div>
+
+    <div class="lessons-grid">
+      
+      <!-- КОНСПЕКТ 1 -->
+      <div class="lesson-card" data-age="5-6">
+        <div class="lesson-header">
+          <div class="lesson-icon">🏙️</div>
+          <div>
+            <h3 class="lesson-title">Знакомство с городом Петропавловск</h3>
+            <div class="lesson-meta">
+              <span class="lesson-age">5-6 лет</span>
+              <span class="lesson-duration">25-30 минут</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="lesson-preview">
+          <p><strong>Цель:</strong> Познакомить детей с родным городом, его историей и достопримечательностями.</p>
+          <ul class="lesson-objectives">
+            <li>Формировать представление о городе Петропавловске</li>
+            <li>Развивать патриотические чувства и любовь к малой родине</li>
+            <li>Воспитывать интерес к истории родного края</li>
+          </ul>
+        </div>
+        
+        <button class="lesson-expand-btn" onclick="toggleLesson(this)">
+          <span>Развернуть конспект</span>
+          <span class="expand-icon">▼</span>
+        </button>
+        
+        <div class="lesson-content">
+          
+          <div class="lesson-block">
+            <h4>📋 Оборудование и материалы</h4>
+            <ul>
+              <li>Карта города Петропавловска</li>
+              <li>Фотографии достопримечательностей</li>
+              <li>Интерактивная презентация</li>
+              <li>Раздаточный материал (картинки)</li>
+            </ul>
+          </div>
+
+          <div class="lesson-block">
+            <h4>📝 Ход занятия</h4>
+            
+            <div class="lesson-step">
+              <div class="step-number">1</div>
+              <div class="step-content">
+                <h5>Организационный момент (2-3 мин)</h5>
+                <p>Воспитатель приветствует детей и предлагает отправиться в путешествие по родному городу.</p>
+                <div class="step-dialog">
+                  <strong>Воспитатель:</strong> "Ребята, кто из вас знает, как называется наш город? Правильно, Петропавловск! Сегодня мы узнаем много интересного о нашем городе."
+                </div>
+              </div>
+            </div>
+
+            <div class="lesson-step">
+              <div class="step-number">2</div>
+              <div class="step-content">
+                <h5>Основная часть (15-18 мин)</h5>
+                
+                <p><strong>Беседа о городе:</strong></p>
+                <ul>
+                  <li>Показать на карте расположение Петропавловска</li>
+                  <li>Рассказать краткую историю города (основан в 1752 году)</li>
+                  <li>Объяснить, почему город так называется (в честь апостолов Петра и Павла)</li>
+                </ul>
+
+                <p><strong>Знакомство с достопримечательностями:</strong></p>
+                <ol>
+                  <li><strong>Мечеть имени Машхур Жусупа</strong> — красивое здание с зелёным куполом</li>
+                  <li><strong>Драматический театр</strong> — место, где показывают спектакли</li>
+                  <li><strong>Парк культуры и отдыха</strong> — где можно гулять и играть</li>
+                </ol>
+
+                <div class="step-activity">
+                  <strong>Физкультминутка:</strong> "Мы по городу идём"
+                  <br>Дети выполняют движения под стихотворение о прогулке по городу.
+                </div>
+              </div>
+            </div>
+
+            <div class="lesson-step">
+              <div class="step-number">3</div>
+              <div class="step-content">
+                <h5>Практическая часть (5-7 мин)</h5>
+                <p>Дети рассматривают фотографии достопримечательностей и пробуют назвать их. Можно предложить дидактическую игру "Найди пару" — соотнести название с картинкой.</p>
+              </div>
+            </div>
+
+            <div class="lesson-step">
+              <div class="step-number">4</div>
+              <div class="step-content">
+                <h5>Заключительная часть (2-3 мин)</h5>
+                <p>Подведение итогов. Воспитатель задаёт вопросы:</p>
+                <ul>
+                  <li>Что нового вы узнали о нашем городе?</li>
+                  <li>Какая достопримечательность вам понравилась больше всего?</li>
+                  <li>Почему важно знать историю родного города?</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="lesson-block">
+            <h4>🎯 Планируемые результаты</h4>
+            <ul>
+              <li>Дети знают название родного города</li>
+              <li>Могут назвать 3-4 основные достопримечательности</li>
+              <li>Проявляют интерес к истории города</li>
+              <li>Развиты патриотические чувства</li>
+            </ul>
+          </div>
+
+          <div class="lesson-block">
+            <h4>💡 Рекомендации для воспитателя</h4>
+            <ul>
+              <li>Используйте яркие фотографии хорошего качества</li>
+              <li>Говорите простым, доступным языком</li>
+              <li>Поощряйте активность детей</li>
+              <li>После занятия можно организовать выставку рисунков "Мой город"</li>
+            </ul>
+          </div>
+
+          <div class="lesson-actions">
+            <button class="btn btn-download">
+              <span>📥</span>
+              Скачать конспект PDF
+            </button>
+            <button class="btn btn-secondary">
+              <span>📊</span>
+              Скачать презентацию
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- КОНСПЕКТ 2 -->
+      <div class="lesson-card" data-age="4-5">
+        <div class="lesson-header">
+          <div class="lesson-icon">🌳</div>
+          <div>
+            <h3 class="lesson-title">Парки нашего города</h3>
+            <div class="lesson-meta">
+              <span class="lesson-age">4-5 лет</span>
+              <span class="lesson-duration">20-25 минут</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="lesson-preview">
+          <p><strong>Цель:</strong> Познакомить детей с парками города Петропавловска, формировать бережное отношение к природе.</p>
+          <ul class="lesson-objectives">
+            <li>Развивать представление о парках как месте отдыха</li>
+            <li>Воспитывать экологическую культуру</li>
+            <li>Формировать навыки бережного отношения к природе</li>
+          </ul>
+        </div>
+        
+        <button class="lesson-expand-btn" onclick="toggleLesson(this)">
+          <span>Развернуть конспект</span>
+          <span class="expand-icon">▼</span>
+        </button>
+        
+        <div class="lesson-content">
+          
+          <div class="lesson-block">
+            <h4>📋 Оборудование и материалы</h4>
+            <ul>
+              <li>Фотографии парков (Парк культуры, Парк Победы)</li>
+              <li>Картинки с правилами поведения в парке</li>
+              <li>Цветная бумага и клей для аппликации</li>
+              <li>Аудиозапись звуков природы</li>
+            </ul>
+          </div>
+
+          <div class="lesson-block">
+            <h4>📝 Ход занятия</h4>
+            
+            <div class="lesson-step">
+              <div class="step-number">1</div>
+              <div class="step-content">
+                <h5>Вводная часть (3-4 мин)</h5>
+                <p>Включить звуки природы (пение птиц, шум листвы). Спросить детей, где можно услышать такие звуки.</p>
+                <div class="step-dialog">
+                  <strong>Воспитатель:</strong> "Ребята, послушайте эти звуки. Где вы их слышали? Правильно, в парке! Сегодня мы поговорим о парках нашего города."
+                </div>
+              </div>
+            </div>
+
+            <div class="lesson-step">
+              <div class="step-number">2</div>
+              <div class="step-content">
+                <h5>Основная часть (12-15 мин)</h5>
+                
+                <p><strong>Знакомство с парками:</strong></p>
+                <ul>
+                  <li><strong>Парк культуры и отдыха</strong> — большой парк с аттракционами, деревьями и фонтанами</li>
+                  <li><strong>Парк Победы</strong> — памятное место с монументом</li>
+                </ul>
+
+                <p><strong>Беседа о природе в парке:</strong></p>
+                <ul>
+                  <li>Какие деревья растут в парке? (берёза, тополь, клён)</li>
+                  <li>Какие птицы живут? (воробьи, голуби, вороны)</li>
+                  <li>Что можно делать в парке? (гулять, играть, отдыхать)</li>
+                </ul>
+
+                <div class="step-activity">
+                  <strong>Игра:</strong> "Мы идём в парк"
+                  <br>Дети имитируют прогулку по парку: нюхают цветы, слушают птиц, качаются на качелях.
+                </div>
+
+                <p><strong>Правила поведения в парке:</strong></p>
+                <ol>
+                  <li>Не ломать ветки деревьев</li>
+                  <li>Не топтать газоны</li>
+                  <li>Не мусорить, убирать за собой</li>
+                  <li>Не обижать птиц и животных</li>
+                </ol>
+              </div>
+            </div>
+
+            <div class="lesson-step">
+              <div class="step-number">3</div>
+              <div class="step-content">
+                <h5>Творческая работа (5-6 мин)</h5>
+                <p>Аппликация "Дерево в парке". Дети наклеивают заготовки листьев на силуэт дерева.</p>
+              </div>
+            </div>
+
+            <div class="lesson-step">
+              <div class="step-number">4</div>
+              <div class="step-content">
+                <h5>Заключение (2 мин)</h5>
+                <p>Выставка работ. Воспитатель хвалит детей и напоминает о бережном отношении к природе.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lesson-block">
+            <h4>🎯 Планируемые результаты</h4>
+            <ul>
+              <li>Дети знают названия парков города</li>
+              <li>Понимают правила поведения в парке</li>
+              <li>Проявляют бережное отношение к природе</li>
+            </ul>
+          </div>
+
+          <div class="lesson-actions">
+            <button class="btn btn-download">
+              <span>📥</span>
+              Скачать конспект PDF
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- КОНСПЕКТ 3 -->
+      <div class="lesson-card" data-age="6-7">
+        <div class="lesson-header">
+          <div class="lesson-icon">🏛️</div>
+          <div>
+            <h3 class="lesson-title">История Петропавловска</h3>
+            <div class="lesson-meta">
+              <span class="lesson-age">6-7 лет</span>
+              <span class="lesson-duration">30-35 минут</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="lesson-preview">
+          <p><strong>Цель:</strong> Познакомить детей с историей основания города, развивать исторические представления.</p>
+          <ul class="lesson-objectives">
+            <li>Формировать интерес к истории родного города</li>
+            <li>Развивать представление о времени (прошлое, настоящее)</li>
+            <li>Воспитывать уважение к истории малой родины</li>
+          </ul>
+        </div>
+        
+        <button class="lesson-expand-btn" onclick="toggleLesson(this)">
+          <span>Развернуть конспект</span>
+          <span class="expand-icon">▼</span>
+        </button>
+        
+        <div class="lesson-content">
+          
+          <div class="lesson-block">
+            <h4>📋 Оборудование и материалы</h4>
+            <ul>
+              <li>Презентация с историческими фото</li>
+              <li>Карта города (старая и современная)</li>
+              <li>Иллюстрации крепости 18 века</li>
+              <li>Лента времени</li>
+            </ul>
+          </div>
+
+          <div class="lesson-block">
+            <h4>📝 Ход занятия</h4>
+            
+            <div class="lesson-step">
+              <div class="step-number">1</div>
+              <div class="step-content">
+                <h5>Введение (3-4 мин)</h5>
+                <p>Показать современное фото города и старинную фотографию. Спросить, чем они отличаются.</p>
+              </div>
+            </div>
+
+            <div class="lesson-step">
+              <div class="step-number">2</div>
+              <div class="step-content">
+                <h5>Рассказ об истории города (15-18 мин)</h5>
+                
+                <p><strong>1752 год — основание города</strong></p>
+                <ul>
+                  <li>Сначала была построена крепость</li>
+                  <li>Названа в честь святых Петра и Павла</li>
+                  <li>Крепость защищала людей</li>
+                </ul>
+
+                <p><strong>Развитие города:</strong></p>
+                <ul>
+                  <li>Строились дома, улицы, магазины</li>
+                  <li>Появились школы и больницы</li>
+                  <li>Город рос и развивался</li>
+                </ul>
+
+                <p><strong>Сравнение прошлого и настоящего:</strong></p>
+                <table class="comparison-table">
+                  <tr>
+                    <th>Раньше</th>
+                    <th>Сейчас</th>
+                  </tr>
+                  <tr>
+                    <td>Деревянные дома</td>
+                    <td>Многоэтажные здания</td>
+                  </tr>
+                  <tr>
+                    <td>Грунтовые дороги</td>
+                    <td>Асфальтированные улицы</td>
+                  </tr>
+                  <tr>
+                    <td>Конные повозки</td>
+                    <td>Автомобили и автобусы</td>
+                  </tr>
+                </table>
+
+                <div class="step-activity">
+                  <strong>Интерактив:</strong> Работа с лентой времени
+                  <br>Дети размещают картинки событий на ленте времени от прошлого к настоящему.
+                </div>
+              </div>
+            </div>
+
+            <div class="lesson-step">
+              <div class="step-number">3</div>
+              <div class="step-content">
+                <h5>Викторина (8-10 мин)</h5>
+                <ol>
+                  <li>В каком году основан Петропавловск? (1752)</li>
+                  <li>В честь кого назван город? (святых Петра и Павла)</li>
+                  <li>Что было построено сначала? (крепость)</li>
+                  <li>Сколько лет нашему городу? (более 270 лет)</li>
+                </ol>
+              </div>
+            </div>
+
+            <div class="lesson-step">
+              <div class="step-number">4</div>
+              <div class="step-content">
+                <h5>Заключение (2-3 мин)</h5>
+                <p>Обсуждение: почему важно знать историю своего города? Как мы можем помочь городу стать ещё лучше?</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lesson-block">
+            <h4>🎯 Планируемые результаты</h4>
+            <ul>
+              <li>Дети знают год основания города (1752)</li>
+              <li>Понимают, что город имеет богатую историю</li>
+              <li>Могут сравнить прошлое и настоящее</li>
+              <li>Проявляют уважение к истории города</li>
+            </ul>
+          </div>
+
+          <div class="lesson-block">
+            <h4>💡 Домашнее задание</h4>
+            <p>Попросить родителей рассказать, как выглядел город, когда они были детьми. Принести старые семейные фотографии на фоне города (по желанию).</p>
+          </div>
+
+          <div class="lesson-actions">
+            <button class="btn btn-download">
+              <span>📥</span>
+              Скачать конспект PDF
+            </button>
+            <button class="btn btn-secondary">
+              <span>📊</span>
+              Презентация
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- КОНСПЕКТ 4 -->
+      <div class="lesson-card" data-age="5-6">
+        <div class="lesson-header">
+          <div class="lesson-icon">🕌</div>
+          <div>
+            <h3 class="lesson-title">Достопримечательности Петропавловска</h3>
+            <div class="lesson-meta">
+              <span class="lesson-age">5-6 лет</span>
+              <span class="lesson-duration">25-30 минут</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="lesson-preview">
+          <p><strong>Цель:</strong> Познакомить с основными достопримечательностями города, воспитывать чувство гордости за родной город.</p>
+          <ul class="lesson-objectives">
+            <li>Расширять знания о городских объектах</li>
+            <li>Развивать наблюдательность и память</li>
+            <li>Формировать уважение к культурным объектам</li>
+          </ul>
+        </div>
+        
+        <button class="lesson-expand-btn" onclick="toggleLesson(this)">
+          <span>Развернуть конспект</span>
+          <span class="expand-icon">▼</span>
+        </button>
+        
+        <div class="lesson-content">
+          
+          <div class="lesson-block">
+            <h4>📋 Оборудование и материалы</h4>
+            <ul>
+              <li>Фотографии всех 9 достопримечательностей</li>
+              <li>Карта города с отметками</li>
+              <li>Карточки для игры "Найди пару"</li>
+              <li>Раздаточные картинки для раскрашивания</li>
+            </ul>
+          </div>
+
+          <div class="lesson-block">
+            <h4>📝 Ход занятия</h4>
+            
+            <div class="lesson-step">
+              <div class="step-number">1</div>
+              <div class="step-content">
+                <h5>Мотивация (2-3 мин)</h5>
+                <p>Загадка: "Это место в городе, где все любят фотографироваться, оно красивое и известное. Что это?" (Достопримечательность)</p>
+              </div>
+            </div>
+
+            <div class="lesson-step">
+              <div class="step-number">2</div>
+              <div class="step-content">
+                <h5>Знакомство с достопримечательностями (18-20 мин)</h5>
+                
+                <div class="landmark-item">
+                  <strong>1. Мечеть имени Машхур Жусупа</strong>
+                  <ul>
+                    <li>Самая большая мечеть области</li>
+                    <li>Красивый зелёный купол</li>
+                    <li>Высокие минареты</li>
+                  </ul>
+                </div>
+
+                <div class="landmark-item">
+                  <strong>2. Драматический театр имени С. Муканова</strong>
+                  <ul>
+                    <li>Здесь показывают спектакли</li>
+                    <li>Красивое здание с колоннами</li>
+                    <li>Работает более 80 лет</li>
+                  </ul>
+                </div>
+
+                <div class="landmark-item">
+                  <strong>3. Музей истории города</strong>
+                  <ul>
+                    <li>Хранит старинные вещи</li>
+                    <li>Можно узнать про историю</li>
+                    <li>Есть фотографии и документы</li>
+                  </ul>
+                </div>
+
+                <div class="landmark-item">
+                  <strong>4. Кинотеатр "Космос"</strong>
+                  <ul>
+                    <li>Смотрят фильмы и мультики</li>
+                    <li>Большие залы</li>
+                    <li>Современное оборудование</li>
+                  </ul>
+                </div>
+
+                <div class="landmark-item">
+                  <strong>5. Парк культуры и отдыха</strong>
+                  <ul>
+                    <li>Место для прогулок</li>
+                    <li>Аттракционы для детей</li>
+                    <li>Красивые клумбы и фонтаны</li>
+                  </ul>
+                </div>
+
+                <div class="step-activity">
+                  <strong>Физкультминутка:</strong> "Экскурсия по городу"
+                  <br>Дети "едут на автобусе" (имитация), "фотографируют" достопримечательности, "поднимаются по лестнице" театра.
+                </div>
+
+                <div class="landmark-item">
+                  <strong>6. Стела "Петропавловск"</strong>
+                  <ul>
+                    <li>При въезде в город</li>
+                    <li>Высокий памятный знак</li>
+                    <li>Название города большими буквами</li>
+                  </ul>
+                </div>
+
+                <div class="landmark-item">
+                  <strong>7. Набережная реки Ишим</strong>
+                  <ul>
+                    <li>Красивое место для прогулок</li>
+                    <li>Вид на реку</li>
+                    <li>Скамейки и фонари</li>
+                  </ul>
+                </div>
+
+                <div class="landmark-item">
+                  <strong>8. Площадь Абая</strong>
+                  <ul>
+                    <li>Центральная площадь города</li>
+                    <li>Памятник Абаю Кунанбаеву</li>
+                    <li>Место проведения праздников</li>
+                  </ul>
+                </div>
+
+                <div class="landmark-item">
+                  <strong>9. Железнодорожный вокзал</strong>
+                  <ul>
+                    <li>Отсюда уезжают поезда</li>
+                    <li>Красивое здание</li>
+                    <li>Важный транспортный узел</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="lesson-step">
+              <div class="step-number">3</div>
+              <div class="step-content">
+                <h5>Закрепление (5-7 мин)</h5>
+                <p><strong>Игра "Найди достопримечательность":</strong></p>
+                <p>Воспитатель показывает часть фотографии, дети угадывают, что это за место.</p>
+              </div>
+            </div>
+
+            <div class="lesson-step">
+              <div class="step-number">4</div>
+              <div class="step-content">
+                <h5>Рефлексия (2-3 мин)</h5>
+                <p>Вопросы:</p>
+                <ul>
+                  <li>Какая достопримечательность понравилась больше всего?</li>
+                  <li>Где вы уже были?</li>
+                  <li>Куда хотели бы сходить с родителями?</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="lesson-block">
+            <h4>🎯 Планируемые результаты</h4>
+            <ul>
+              <li>Дети знают названия 5-7 достопримечательностей</li>
+              <li>Могут узнать их на фотографиях</li>
+              <li>Понимают значение каждого объекта</li>
+              <li>Испытывают гордость за родной город</li>
+            </ul>
+          </div>
+
+          <div class="lesson-block">
+            <h4>💡 Дополнительные материалы</h4>
+            <ul>
+              <li>Можно организовать виртуальную экскурсию по городу</li>
+              <li>Предложить родителям сходить к одной из достопримечательностей в выходные</li>
+              <li>Сделать фотовыставку "Моё любимое место в городе"</li>
+            </ul>
+          </div>
+
+          <div class="lesson-actions">
+            <button class="btn btn-download">
+              <span>📥</span>
+              Скачать конспект PDF
+            </button>
+            <button class="btn btn-secondary">
+              <span>🖼️</span>
+              Скачать фотографии
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- КОНСПЕКТ 5 -->
+      <div class="lesson-card" data-age="3-4">
+        <div class="lesson-header">
+          <div class="lesson-icon">🏠</div>
+          <div>
+            <h3 class="lesson-title">Мой дом, моя улица</h3>
+            <div class="lesson-meta">
+              <span class="lesson-age">3-4 года</span>
+              <span class="lesson-duration">15-20 минут</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="lesson-preview">
+          <p><strong>Цель:</strong> Формировать представление о доме и улице, развивать пространственную ориентацию.</p>
+          <ul class="lesson-objectives">
+            <li>Познакомить с понятиями "дом", "улица", "адрес"</li>
+            <li>Развивать речь и память</li>
+            <li>Воспитывать любовь к своему дому</li>
+          </ul>
+        </div>
+        
+        <button class="lesson-expand-btn" onclick="toggleLesson(this)">
+          <span>Развернуть конспект</span>
+          <span class="expand-icon">▼</span>
+        </button>
+        
+        <div class="lesson-content">
+          
+          <div class="lesson-block">
+            <h4>📋 Оборудование и материалы</h4>
+            <ul>
+              <li>Игрушечные домики</li>
+              <li>Картинки с изображением домов</li>
+              <li>Кубики для строительства</li>
+              <li>Цветные карандаши и бумага</li>
+            </ul>
+          </div>
+
+          <div class="lesson-block">
+            <h4>📝 Ход занятия</h4>
+            
+            <div class="lesson-step">
+              <div class="step-number">1</div>
+              <div class="step-content">
+                <h5>Организационный момент (2 мин)</h5>
+                <p>Дети садятся в круг. Воспитатель показывает игрушечный домик.</p>
+                <div class="step-dialog">
+                  <strong>Воспитатель:</strong> "Посмотрите, какой красивый домик! У каждого из вас тоже есть свой дом. Давайте расскажем о наших домах!"
+                </div>
+              </div>
+            </div>
+
+            <div class="lesson-step">
+              <div class="step-number">2</div>
+              <div class="step-content">
+                <h5>Беседа (8-10 мин)</h5>
+                
+                <p><strong>Что такое дом?</strong></p>
+                <ul>
+                  <li>Место, где мы живём</li>
+                  <li>Там живёт наша семья</li>
+                  <li>В доме тепло и уютно</li>
+                  <li>Есть комнаты, кухня, ванная</li>
+                </ul>
+
+                <p><strong>Что такое улица?</strong></p>
+                <ul>
+                  <li>На улице стоят дома</li>
+                  <li>По улице ездят машины</li>
+                  <li>Люди гуляют по тротуару</li>
+                  <li>Каждая улица имеет название</li>
+                </ul>
+
+                <p><strong>Адрес — это домашний адрес:</strong></p>
+                <p>Название улицы + номер дома + номер квартиры</p>
+                <p>Например: улица Конституции, дом 55, квартира 12</p>
+
+                <div class="step-activity">
+                  <strong>Игра:</strong> "Строим дом"
+                  <br>Из кубиков дети строят домики. Воспитатель помогает: "Это стены, это крыша, это окно".
+                </div>
+              </div>
+            </div>
+
+            <div class="lesson-step">
+              <div class="step-number">3</div>
+              <div class="step-content">
+                <h5>Рисование (5 мин)</h5>
+                <p>Дети рисуют свой дом (простой домик с окнами, дверью и крышей). Воспитатель помогает.</p>
+              </div>
+            </div>
+
+            <div class="lesson-step">
+              <div class="step-number">4</div>
+              <div class="step-content">
+                <h5>Заключение (2 мин)</h5>
+                <p>Рассматриваем рисунки. Каждый ребёнок показывает свой дом и рассказывает: "Это мой дом. Я живу на улице..."</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lesson-block">
+            <h4>🎯 Планируемые результаты</h4>
+            <ul>
+              <li>Дети понимают, что такое дом и улица</li>
+              <li>Знают название своей улицы (при помощи взрослых)</li>
+              <li>Могут нарисовать простой домик</li>
+            </ul>
+          </div>
+
+          <div class="lesson-block">
+            <h4>💡 Работа с родителями</h4>
+            <p>Попросить родителей повторить с детьми домашний адрес. Можно показать дом на фотографии и рассказать, на какой улице он находится.</p>
+          </div>
+
+          <div class="lesson-actions">
+            <button class="btn btn-download">
+              <span>📥</span>
+              Скачать конспект PDF
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="info-banner">
+      <div class="info-icon">💡</div>
+      <div>
+        <h3>Нужна помощь с адаптацией?</h3>
+        <p>Все конспекты можно адаптировать под возраст и уровень подготовки детей вашей группы. При необходимости сокращайте или расширяйте отдельные части занятия.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <!-- БЛОК ДОВЕРИЯ -->
+    <div class="trust-badge">
+      <div class="trust-badge-icon">🎓</div>
+      <div class="trust-badge-content">
+        <div class="trust-badge-title">Проект разработан на базе кафедры педагогики</div>
+        <div class="trust-badge-subtitle">Университета имени М. Козыбаева</div>
+      </div>
+    </div>
+    
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <div class="footer-logo-icon">🎓</div>
+          <div>
+            <div class="footer-logo-title">Университет Козыбаева</div>
+            <div class="footer-logo-sub">Образовательный проект</div>
+          </div>
+        </div>
+        <p class="footer-text">Дипломный образовательный проект для дошкольников Петропавловска, 2025.</p>
+      </div>
+      
+      <div>
+        <h4>Разделы</h4>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="methodical.html">Методическая копилка</a></li>
+          <li><a href="games.html">Игры</a></li>
+          <li><a href="presentations.html">Презентации</a></li>
+        </ul>
+      </div>
+      
+      <div>
+        <h4>Для кого</h4>
+        <ul>
+          <li><a href="methodical.html">Воспитателям</a></li>
+          <li><a href="methodical.html">Родителям</a></li>
+          <li><a href="games.html">Детям</a></li>
+        </ul>
+      </div>
+      
+      <div>
+        <h4>Контакты</h4>
+        <ul class="footer-contacts">
+          <li><span>📍</span> г. Петропавловск</li>
+          <li><span>📧</span> info@nkzu.kz</li>
+          <li><span>📞</span> +7 (7152) 46-14-14</li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>© 2025 Университет имени М. Козыбаева. Все права защищены.</p>
+      <p>Дипломный проект · г. Петропавловsk</p>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop">↑</button>
+
+<script src="script.js"></script>
+<script src="methodical-scripts.js"></script>
+</body>
+</html>
